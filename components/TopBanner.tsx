@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { site } from "@/data/site";
 
-// Bandeau sticky qui apparaît au scroll : "Rappelé en 1h"
+// Bandeau qui apparaît au scroll. Compact sur mobile, complet sur desktop.
 export default function TopBanner() {
   const [visible, setVisible] = useState(false);
 
@@ -18,14 +18,24 @@ export default function TopBanner() {
   }, []);
 
   return (
-    <div className={`top-banner ${visible ? "is-visible" : ""}`} role="region" aria-label="Rappel rapide">
+    <div
+      className={`top-banner ${visible ? "is-visible" : ""}`}
+      role="region"
+      aria-label="Réponse rapide"
+      aria-hidden={!visible}
+    >
       <div className="container top-banner__inner">
         <span className="top-banner__pulse" aria-hidden />
         <span className="top-banner__text">
-          <strong>Réponse rapide</strong> — diagnostic gratuit, devis sans engagement
+          <span className="top-banner__text--full">
+            <strong>Réponse rapide</strong> — diagnostic gratuit, devis sans engagement
+          </span>
+          <span className="top-banner__text--short">
+            <strong>Réponse rapide</strong> · devis gratuit
+          </span>
         </span>
         <Link href="/devis-nettoyage-toiture-bordeaux" className="top-banner__cta">
-          Être rappelé →
+          Devis →
         </Link>
         <a href={`tel:${site.phoneRaw}`} className="top-banner__phone">
           ☎ {site.phone}
