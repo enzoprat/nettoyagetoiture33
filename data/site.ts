@@ -7,8 +7,8 @@ export const site = {
   description:
     "Entreprise spécialisée dans le nettoyage, démoussage et traitement hydrofuge de toiture à Bordeaux et en Gironde. Devis gratuit, intervention rapide, traitement durable.",
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://nettoyagetoiture33.fr",
-  phone: process.env.NEXT_PUBLIC_PHONE || "05 00 00 00 00",
-  phoneRaw: process.env.NEXT_PUBLIC_PHONE_RAW || "+33500000000",
+  phone: process.env.NEXT_PUBLIC_PHONE || "07 56 80 36 72",
+  phoneRaw: process.env.NEXT_PUBLIC_PHONE_RAW || "+33756803672",
   email: process.env.NEXT_PUBLIC_EMAIL || "contact@nettoyagetoiture33.fr",
   // TODO: remplir une vraie adresse pour Google Business Profile et le LocalBusiness schema
   address: {
